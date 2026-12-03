@@ -50,7 +50,7 @@ cd neo-process-manager
 Preview the processes that would be terminated without actually closing them.
 
 ```powershell
-.\neo2.ps1 -WhatIf
+.\neo-process manager.ps1 -WhatIf
 ```
 
 ### 2. Execute Process Cleanup
@@ -58,7 +58,7 @@ Preview the processes that would be terminated without actually closing them.
 Run the script normally:
 
 ```powershell
-.\neo2.ps1
+.\neo-process manager.ps1
 ```
 
 ### 3. Confirmation Mode
@@ -66,7 +66,7 @@ Run the script normally:
 Request confirmation before each process termination:
 
 ```powershell
-.\neo2.ps1 -Confirm
+.\neo-process manager.ps1 -Confirm
 ```
 
 ## How It Works
